@@ -1,6 +1,37 @@
-backend/.env
-backend/.venv/
-backend/__pycache__/
-backend/.pytest_cache/
-frontend/node_modules/
-frontend/dist/
+# Environment and secret files
+.env
+.env.*
+*.env
+!.env.example
+!**/.env.example
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+builds/
+out/
+.vite/
+
+# Private database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Local logs and editor/system files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
